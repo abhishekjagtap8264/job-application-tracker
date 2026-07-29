@@ -1,0 +1,49 @@
+### REGISTER USER
+
+POST https://potential-goldfish-v6x5rw6g9x69cwwxr-5000.app.github.dev/register
+Content-Type: application/json
+
+{
+    "name":"Abhishek",
+    "email":"test@gmail.com",
+    "password":"123456"
+}
+
+
+### LOGIN USER
+
+POST https://potential-goldfish-v6x5rw6g9x69cwwxr-5000.app.github.dev/login
+Content-Type: application/json
+
+{
+    "email":"test@gmail.com",
+    "password":"123456"
+}
+
+
+### GET ALL APPLICATIONS (Protected)
+
+GET https://potential-goldfish-v6x5rw6g9x69cwwxr-5000.app.github.dev/applications
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMzkzNWVhZDYzM2YyYmY2MzNiZGE1YSIsImlhdCI6MTc4MjIxNjI5MH0.E5vyPgZfLKJOFbHEJOjwFo1IXCQn6lSZ2EwqAoHoOnY
+
+
+### ADD APPLICATION (Protected)
+
+POST https://potential-goldfish-v6x5rw6g9x69cwwxr-5000.app.github.dev/applications
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMzkzNWVhZDYzM2YyYmY2MzNiZGE1YSIsImlhdCI6MTc4MjIxNjI5MH0.E5vyPgZfLKJOFbHEJOjwFo1IXCQn6lSZ2EwqAoHoOnY
+Content-Type: application/json
+
+{
+    "company":"Microsoft",
+    "role":"Software Engineer",
+    "status":"Applied"
+}
+
+### Sync Gmail
+
+POST https://potential-goldfish-v6x5rw6g9x69cwwxr-5000.app.github.dev/sync-gmail
+
+Authorization: 
+curl -X POST https://potential-goldfish-v6x5rw6g9x69cwwxr-5000.app.github.dev/sync-gmail \
+-H "Authorization: TOKEN"
+

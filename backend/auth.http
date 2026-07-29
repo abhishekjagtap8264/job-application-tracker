@@ -1,0 +1,8 @@
+POST https://potential-goldfish-v6x5rw6g9x69cwwxr-5000.app.github.dev/register
+Content-Type: application/json
+
+{
+"name":"Abhishek",
+"email":"test@gmail.com",
+"password":"123456"
+}
